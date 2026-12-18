@@ -13,18 +13,18 @@
     </image>
     
     <item>
-      <title>STAPLE: Static Sparse Upcycling of Pretrained Checkpoints via Embedding Modules</title>
-      <link>https://shuoweijin.com/publication/staple/</link>
-      <pubDate>Thu, 08 Oct 2026 00:00:00 +0000</pubDate>
-      <guid>https://shuoweijin.com/publication/staple/</guid>
+      <title>ServeLearnBench: How Well Can Agents Self-Improve from Serving Experience?</title>
+      <link>https://shuoweijin.com/publication/servelearnbench/</link>
+      <pubDate>Mon, 26 Apr 2027 00:00:00 +0000</pubDate>
+      <guid>https://shuoweijin.com/publication/servelearnbench/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>ServeLearnBench: How Well Can Agents Self-Improve from Serving Experience?</title>
-      <link>https://shuoweijin.com/publication/servelearnbench/</link>
-      <pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
-      <guid>https://shuoweijin.com/publication/servelearnbench/</guid>
+      <title>STAPLE: Static Sparse Upcycling of Pretrained Checkpoints via Embedding Modules</title>
+      <link>https://shuoweijin.com/publication/staple/</link>
+      <pubDate>Thu, 08 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://shuoweijin.com/publication/staple/</guid>
       <description></description>
     </item>
     
@@ -654,6 +654,14 @@
     
     <item>
       <title>神的游戏 by Deserts Chang (张悬)/An Pu (安溥)</title>
+      <link></link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid></guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>笑傲江湖 (The Smiling, Proud Wanderer)</title>
       <link></link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid></guid>

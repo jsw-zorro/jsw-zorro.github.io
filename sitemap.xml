@@ -3,27 +3,27 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://shuoweijin.com/tag/llm/</loc>
-    <lastmod>2026-10-08T00:00:00+00:00</lastmod>
+    <lastmod>2027-04-26T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://shuoweijin.com/tag/post-training/</loc>
+    <lastmod>2027-04-26T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://shuoweijin.com/publication/</loc>
-    <lastmod>2026-10-08T00:00:00+00:00</lastmod>
+    <lastmod>2027-04-26T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://shuoweijin.com/publication/servelearnbench/</loc>
+    <lastmod>2027-04-26T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://shuoweijin.com/tags/</loc>
+    <lastmod>2027-04-26T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://shuoweijin.com/publication/staple/</loc>
     <lastmod>2026-10-08T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>https://shuoweijin.com/tags/</loc>
-    <lastmod>2026-10-08T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>https://shuoweijin.com/tag/post-training/</loc>
-    <lastmod>2026-10-06T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>https://shuoweijin.com/publication/servelearnbench/</loc>
-    <lastmod>2026-10-06T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://shuoweijin.com/publication/astraflow/</loc>
